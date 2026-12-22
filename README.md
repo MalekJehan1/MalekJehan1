@@ -109,7 +109,7 @@ class Malek {
 
 <p align="center">
   <a href="https://github.com/MalekJehan1"><img src="https://img.shields.io/badge/GitHub-MalekJehan1-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <!-- Adicione aqui: LinkedIn, e-mail, portfólio -->
+  <a href="https://www.linkedin.com/in/malek-jehani-a30153231/"><img src="https://img.shields.io/badge/LinkedIn-Malek%20Jehani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
