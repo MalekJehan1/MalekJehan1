@@ -50,28 +50,28 @@ class Malek {
 | Projeto | O que é | Stack |
 |---|---|---|
 | **LMI Connect** | App de comunicação estilo Discord: servidores, chat de texto, voz, câmera e compartilhamento de tela em tempo real | Flutter · Go · PostgreSQL · Redis · LiveKit |
-| **LMI Stats** | Plataforma de análise de League of Legends com a API da Riot | TypeScript |
+| [**LMI Stats**](https://github.com/MalekJehan1/lmi-stats) | Plataforma de análise de League of Legends com a API da Riot | TypeScript |
 | **LMI Boost** | App Windows com diagnóstico, backup protegido e recuperação | C# |
-| **Zona Off** | Coleção de minijogos offline | Flutter · Dart |
+| [**Zona Off**](https://github.com/MalekJehan1/zona_off) | Coleção de minijogos offline (2048, Sudoku, Memória…) com temas claro e neon | Flutter · Dart |
 
 ---
 
 ## 📌 Projetos em destaque
 
 <p align="center">
-  <a href="https://github.com/MalekJehan1/lmi-stats">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MalekJehan1&repo=lmi-stats&theme=tokyonight&hide_border=true" alt="lmi-stats" />
+  <a href="https://github.com/MalekJehan1/zona_off">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MalekJehan1&repo=zona_off&theme=tokyonight&hide_border=true" alt="zona_off" />
   </a>
-  <a href="https://github.com/MalekJehan1/ifood-extension">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MalekJehan1&repo=ifood-extension&theme=tokyonight&hide_border=true" alt="ifood-extension" />
+  <a href="https://github.com/MalekJehan1/ai-autodev">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MalekJehan1&repo=ai-autodev&theme=tokyonight&hide_border=true" alt="ai-autodev" />
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/MalekJehan1/AutomaAPP">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MalekJehan1&repo=AutomaAPP&theme=tokyonight&hide_border=true" alt="AutomaAPP" />
+  <a href="https://github.com/MalekJehan1/lmi-stats">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MalekJehan1&repo=lmi-stats&theme=tokyonight&hide_border=true" alt="lmi-stats" />
   </a>
-  <a href="https://github.com/MalekJehan1/SalesWebMVC">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MalekJehan1&repo=SalesWebMVC&theme=tokyonight&hide_border=true" alt="SalesWebMVC" />
+  <a href="https://github.com/MalekJehan1/gymcontrol-api">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MalekJehan1&repo=gymcontrol-api&theme=tokyonight&hide_border=true" alt="gymcontrol-api" />
   </a>
 </p>
 
