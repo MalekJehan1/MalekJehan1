@@ -31,7 +31,7 @@ class Malek {
 ```
 
 - 📱 Desenvolvo apps **Flutter** do começo ao fim — do layout à publicação
-- 🧩 Construo APIs e back-ends com **TypeScript/Node**, **Go** e **C#**
+- 🧩 Construo APIs e back-ends com **PHP** e **JavaScript/Node**, rodando em **Docker**
 - 🏗️ Gosto de pensar em **arquitetura**: diagramas C4, decisões e organização de repositórios
 - 🎮 Nas horas vagas: jogos, estatísticas de LoL e automações
 
@@ -39,19 +39,8 @@ class Malek {
 
 ## 🛠️ Tecnologias
 
-<p align="center"><b>Mobile & Front-end</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,js,ts,html,css,react&perline=7" alt="Mobile e Front-end" />
-</p>
-
-<p align="center"><b>Back-end</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,go,cs,dotnet,java,python,php&perline=8" alt="Back-end" />
-</p>
-
-<p align="center"><b>Banco de dados, infra & ferramentas</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,firebase,docker,powershell,cpp,git,github,vscode,androidstudio&perline=11" alt="Ferramentas" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,php,js,html,css,nodejs,mysql,docker,git,github&perline=11" alt="Tecnologias" />
 </p>
 
 ---
