@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Malek%20Jehani&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Dev%20Mobile%20%26%20Full-stack&descAlignY=58&descSize=18" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Malek%20Jehani&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Dev%20Mobile%20%E2%80%A2%20Full-stack&descAlignY=58&descSize=18" alt="Banner" />
 </p>
 
 <!-- Texto digitando -->
@@ -100,7 +100,7 @@ class Malek {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MalekJehan1&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de atividade" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MalekJehan1&theme=tokyonight" alt="Gráfico de atividade" />
 </p>
 
 ---
