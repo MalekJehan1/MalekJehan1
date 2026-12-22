@@ -6,7 +6,7 @@
 <!-- Texto digitando -->
 <p align="center">
   <a href="https://github.com/MalekJehan1">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%40+IFSUL;Desenvolvedor+Flutter+%26+Dart+%F0%9F%93%B1;Back-end+com+TypeScript+%2C+Node+e+C%23;Sempre+construindo+algo+novo+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Dev+Flutter+%F0%9F%92%99;Apps+mobile+do+layout+%C3%A0+publica%C3%A7%C3%A3o+%F0%9F%93%B1;Back-end+com+PHP%2C+Node+e+Docker;Sempre+construindo+algo+novo+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
